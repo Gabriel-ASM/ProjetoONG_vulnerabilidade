@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Currículo - {{ nome }}</title>
+
+    <style>
+        @page {
+            size: A4;
+            margin: 14mm;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #1e293b;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10pt;
+            line-height: 1.45;
+        }
+
+        .curriculo {
+            width: 100%;
+            max-width: 210mm;
+            margin: 0 auto;
+        }
+
+        /* =========================
+           CABEÇALHO
+           ========================= */
+
+        .cabecalho {
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 16px;
+            margin-bottom: 18px;
+        }
+
+        .nome {
+            margin: 0 0 4px 0;
+            color: #0f172a;
+            font-size: 25pt;
+            line-height: 1.1;
+            font-weight: 700;
+        }
+
+        .titulo {
+            margin: 0 0 13px 0;
+            color: #334155;
+            font-size: 13pt;
+            font-weight: 600;
+        }
+
+        .contatos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px 18px;
+            color: #475569;
+            font-size: 8.5pt;
+        }
+
+        .contato {
+            white-space: nowrap;
+        }
+
+        /* =========================
+           RESUMO
+           ========================= */
+
+        .secao-resumo {
+            margin-bottom: 18px;
+        }
+
+        /* =========================
+           ESTRUTURA PRINCIPAL
+           ========================= */
+
+        .grade {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 24px;
+            align-items: start;
+        }
+
+        .coluna-principal,
+        .coluna-lateral {
+            min-width: 0;
+        }
+
+        .secao {
+            margin-bottom: 19px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .titulo-secao {
+            margin: 0 0 10px 0;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #cbd5e1;
+            color: #64748b;
+            font-size: 8.5pt;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+        }
+
+        .texto {
+            margin: 0;
+            color: #334155;
+            font-size: 9.5pt;
+        }
+
+        /* =========================
+           EXPERIÊNCIAS
+           ========================= */
+
+        .experiencia {
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .experiencia:last-child {
+            margin-bottom: 0;
+        }
+
+        .linha-topo {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .funcao {
+            margin: 0;
+            color: #0f172a;
+            font-size: 10pt;
+            font-weight: 700;
+        }
+
+        .empresa {
+            margin: 2px 0 0 0;
+            color: #334155;
+            font-size: 8.8pt;
+            font-weight: 600;
+        }
+
+        .periodo {
+            flex-shrink: 0;
+            color: #64748b;
+            font-size: 8.5pt;
+            font-weight: 600;
+            text-align: right;
+        }
+
+        .lista {
+            margin: 6px 0 0 0;
+            padding-left: 17px;
+            color: #475569;
+            font-size: 8.8pt;
+        }
+
+        .lista li {
+            margin-bottom: 3px;
+        }
+
+        /* =========================
+           FORMAÇÃO
+           ========================= */
+
+        .formacao {
+            margin-bottom: 12px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .formacao:last-child {
+            margin-bottom: 0;
+        }
+
+        .curso-formacao {
+            margin: 0;
+            color: #0f172a;
+            font-size: 9.8pt;
+            font-weight: 700;
+        }
+
+        .instituicao {
+            margin: 2px 0 0 0;
+            color: #475569;
+            font-size: 8.8pt;
+        }
+
+        /* =========================
+           COMPETÊNCIAS
+           ========================= */
+
+        .competencias {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .competencia {
+            display: inline-block;
+            padding: 4px 8px;
+            border: 1px solid #cbd5e1;
+            border-radius: 3px;
+            background: #f8fafc;
+            color: #334155;
+            font-size: 8.3pt;
+            font-weight: 600;
+        }
+
+        /* =========================
+           CURSOS
+           ========================= */
+
+        .curso {
+            margin-bottom: 7px;
+            color: #475569;
+            font-size: 8.8pt;
+        }
+
+        .curso:last-child {
+            margin-bottom: 0;
+        }
+
+        /* =========================
+           CAMPOS OPCIONAIS
+           ========================= */
+
+        .vazio {
+            color: #94a3b8;
+            font-size: 8.5pt;
+        }
+
+        /* =========================
+           IMPRESSÃO / PDF
+           ========================= */
+
+        @media print {
+            body {
+                background: #ffffff;
+            }
+
+            .curriculo {
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="curriculo">
+
+    <!-- =========================
+         CABEÇALHO
+         ========================= -->
+
+    <header class="cabecalho">
+
+        <h1 class="nome">
+            {{ nome }}
+        </h1>
+
+        {% if objetivo %}
+        <p class="titulo">
+            {{ objetivo }}
+        </p>
+        {% endif %}
+
+        <div class="contatos">
+
+            {% if telefone %}
+            <span class="contato">
+                {{ telefone }}
+            </span>
+            {% endif %}
+
+            {% if email %}
+            <span class="contato">
+                {{ email }}
+            </span>
+            {% endif %}
+
+            {% if endereco %}
+            <span class="contato">
+                {{ endereco }}
+            </span>
+            {% endif %}
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         RESUMO PROFISSIONAL
+         ========================= -->
+
+    {% if resumo %}
+    <section class="secao secao-resumo">
+
+        <h2 class="titulo-secao">
+            Resumo Profissional
+        </h2>
+
+        <p class="texto">
+            {{ resumo }}
+        </p>
+
+    </section>
+    {% endif %}
+
+
+    <!-- =========================
+         ESTRUTURA PRINCIPAL
+         ========================= -->
+
+    <div class="grade">
+
+        <!-- =====================
+             COLUNA PRINCIPAL
+             ===================== -->
+
+        <main class="coluna-principal">
+
+            <!-- EXPERIÊNCIA PROFISSIONAL -->
+
+            {% if experiencias %}
+            <section class="secao">
+
+                <h2 class="titulo-secao">
+                    Experiência Profissional
+                </h2>
+
+                <div class="experiencias">
+
+                    <div class="experiencia">
+                        <p class="texto">
+                            {{ experiencias }}
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            {% endif %}
+
+
+            <!-- FORMAÇÃO ACADÊMICA -->
+
+            {% if formacao %}
+            <section class="secao">
+
+                <h2 class="titulo-secao">
+                    Formação Acadêmica
+                </h2>
+
+                <div class="formacao">
+
+                    <p class="curso-formacao">
+                        Formação acadêmica
+                    </p>
+
+                    <p class="instituicao">
+                        {{ formacao }}
+                    </p>
+
+                </div>
+
+            </section>
+            {% endif %}
+
+        </main>
+
+
+        <!-- =====================
+             COLUNA LATERAL
+             ===================== -->
+
+        <aside class="coluna-lateral">
+
+            <!-- COMPETÊNCIAS -->
+
+            {% if competencias %}
+            <section class="secao">
+
+                <h2 class="titulo-secao">
+                    Competências
+                </h2>
+
+                <div class="competencias">
+
+                    {% for competencia in competencias.split(',') %}
+                    {% if competencia.strip() %}
+                    <span class="competencia">
+                        {{ competencia.strip() }}
+                    </span>
+                    {% endif %}
+                    {% endfor %}
+
+                </div>
+
+            </section>
+            {% endif %}
+
+
+            <!-- CURSOS -->
+
+            {% if cursos %}
+            <section class="secao">
+
+                <h2 class="titulo-secao">
+                    Cursos e Qualificações
+                </h2>
+
+                <div class="cursos">
+
+                    {% for curso in cursos.split('\n') %}
+                    {% if curso.strip() %}
+                    <p class="curso">
+                        {{ curso.strip() }}
+                    </p>
+                    {% endif %}
+                    {% endfor %}
+
+                </div>
+
+            </section>
+            {% endif %}
+
+        </aside>
+
+    </div>
+
+</div>
+
+</body>
+</html>
