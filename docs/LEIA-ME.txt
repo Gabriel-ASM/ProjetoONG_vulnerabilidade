@@ -1,0 +1,48 @@
+CURRÍCULO SOLIDÁRIO
+
+1. Extraia a pasta inteira do ZIP.
+2. Abra CurriculoSolidario.exe.
+3. Clique em Novo currículo.
+4. Preencha junto com a pessoa. Somente o nome é obrigatório.
+5. Use Continuar para avançar e Voltar para corrigir.
+6. Na revisão, confira os contatos e a Prévia A4. Use Editar para corrigir.
+7. Clique em Salvar e gerar PDF e escolha onde guardar o documento.
+8. Use Abrir PDF para conferir e imprimir em A4.
+
+Para preencher mais rápido, escolha um dos dez cargos sugeridos.
+O perfil é montado automaticamente a partir do objetivo, das experiências,
+habilidades e cursos preenchidos. Na revisão, confira o perfil e o canal
+de retorno. Para ajustar o perfil, edite as informações de origem.
+Em Experiências, use Iniciar entrevista guiada para responder perguntas
+sobre a tarefa. Clique em Montar frase e revise o texto antes de incluir.
+Você também pode usar Adicionar experiência por preset.
+Escolha um dos 11 setores, incluindo Coleta e triagem de recicláveis.
+Adapte as tarefas ao relato da pessoa. Organização, contexto e datas
+são opcionais. O PDF destaca atividade e organização e mostra intervalos
+como jul/2022 - atual. Para texto livre, escolha o modo Personalizado.
+Na revisão, escolha Clássico, Estilizado ou Com foto. Para usar Com foto,
+selecione um JPG ou PNG. A foto é incluída no PDF e fica fora da planilha.
+Use as setas da Prévia A4 para trocar de página e o menu para ampliar.
+Em janelas estreitas, clique em Prévia A4 ou Dados do currículo.
+Para personalizar por cargo, use Adaptar para vaga, cole o anúncio se
+tiver e confira as experiências e habilidades selecionadas. Alterne
+entre o currículo geral e as versões durante o atendimento. Salve cada
+versão que quiser guardar em um PDF.
+
+Para continuar outro dia, clique em Salvar cadastro.
+Depois, use Buscar cadastro na tela inicial.
+Use Tab para mudar o foco e Espaço para acionar um botão.
+
+Não precisa de internet nem de Excel instalado.
+Não mova o executável para fora da pasta: ele precisa de _internal.
+
+CÓPIA DE SEGURANÇA
+Na tela inicial, abra Dados e cópias de segurança.
+Escolha Salvar cópia de segurança e um local protegido.
+Faça isso regularmente. Os dados ficam neste computador.
+Feche a planilha no Excel antes de salvar pelo aplicativo.
+Para recuperar os cadastros, escolha Restaurar cópia e selecione
+uma planilha de backup. A planilha substituída fica guardada
+em um arquivo separado na pasta de dados.
+
+Compartilhe o PDF somente depois de revisar com a pessoa atendida.

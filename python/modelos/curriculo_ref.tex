@@ -1,0 +1,48 @@
+\documentclass[a4paper,9pt]{extarticle}
+
+\usepackage[utf8]{inputenc} 
+\usepackage{geometry} 
+\setlength{\parindent}{0pt}
+\geometry{a4paper, margin=0.75in} 
+\usepackage{titlesec} 
+\usepackage{enumitem} 
+\usepackage{hyperref} 
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}[\titlerule] 
+\titlespacing*{\section}{0pt}{\baselineskip}{\baselineskip}
+
+% Referência anonimizada: todos os dados abaixo são fictícios.
+\begin{document}
+\pagestyle{empty}
+\begin{center}
+\textbf{\Large Pessoa Exemplo}\\[2pt]
+Cidade, UF | \href{mailto:pessoa@example.com}{pessoa@example.com} | Contato da organização
+\end{center}
+\section*{Objetivo}
+Atuar em serviços gerais, contribuindo com organização e cuidado no trabalho.
+\section*{Escolaridade}
+\textbf{Escola Exemplo} \hfill Período aproximado\\
+Ensino fundamental -- incompleto
+\section*{Experiências}
+\textbf{Trabalho por conta própria}\\
+\textit{Ajudante de serviços gerais} \hfill Período aproximado
+\begin{itemize}
+\item Organização de materiais e limpeza de espaços.
+\item Apoio em pequenas entregas e atendimento.
+\end{itemize}
+\section*{Habilidades e cursos}
+\begin{itemize}
+\item \textbf{Habilidades:} Organização, trabalho em equipe.
+\item \textbf{Cursos:} Curso livre de instituição fictícia.
+\end{itemize}
+\section*{Idiomas}
+\begin{itemize}
+\item \textbf{Português:} Nativo.
+\end{itemize}
+\end{document}

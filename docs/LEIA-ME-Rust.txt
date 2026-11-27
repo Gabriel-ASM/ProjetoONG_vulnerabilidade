@@ -1,0 +1,42 @@
+CURRÍCULO SOLIDÁRIO
+
+Extraia o ZIP e abra CurriculoSolidario.exe. O aplicativo funciona
+offline e usa os recursos do Windows para mostrar a prévia A4.
+
+1. Escolha Novo currículo e preencha junto com a pessoa atendida.
+   Somente o nome é obrigatório. Você pode usar o nome social.
+2. Use Continuar para avançar e Voltar para corrigir.
+3. Na revisão, confira contatos, perfil e Prévia A4.
+4. Use Salvar e gerar PDF para escolher onde guardar o documento.
+5. Abra o PDF para conferir ou imprimir em A4.
+
+Use Salvar cadastro para interromper um atendimento. Na tela inicial,
+use Buscar cadastro para continuar. Tab e Shift+Tab movem o foco.
+
+Em Experiências, escolha Entrevista guiada, Partir de um setor ou
+Preencher em branco. Os 11 setores, como coleta e triagem de
+recicláveis, sugerem tarefas que começam desmarcadas: marque apenas as
+confirmadas. Organização, tipo de trabalho e datas são opcionais. Use
+Editar, Remover, Subir e Descer na lista para ajustar as experiências.
+
+Na revisão, escolha Clássico, Estilizado ou Com foto. O modelo com
+foto aceita JPG e PNG. Use as setas para navegar na prévia e o menu
+para ampliar. Em janelas estreitas, alterne Dados do currículo e
+Prévia A4. As fotos ficam fora da planilha.
+
+Use Adaptar para vaga para escolher experiências e habilidades
+da pessoa. O anúncio é opcional. Você pode salvar PDFs separados
+para cada vaga durante o atendimento.
+
+DADOS E CÓPIAS DE SEGURANÇA
+
+A base fica em %LOCALAPPDATA%\CurriculoSolidario\candidatos.xlsx.
+Feche o Excel antes de salvar pelo aplicativo. Use Dados e cópias
+de segurança para guardar cópias periódicas em local protegido.
+Restaurar cópia valida a planilha e guarda a versão substituída.
+
+A mesma tela importa cadastros antigos em SQLite (.db) quando a
+planilha de destino está vazia. Revise os contatos importados
+e preencha a cidade com a pessoa atendida.
+
+Compartilhe o PDF somente depois de revisar com a pessoa.
